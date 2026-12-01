@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<article class="article">
+  <header class="article-header">
+    <h1>{{ page.title | escape }}</h1>
+    <div class="article-meta">
+      <span class="byline">{{ site.author | escape }}</span>
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+      {% if page.last_modified_at %}<span class="updated">Updated <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: "%B %-d, %Y" }}</time></span>{% endif %}
+    </div>
+  </header>
+  <div class="article-body">
+    {{ content }}
+  </div>
+  <nav class="article-end" aria-label="Article navigation">
+    <a href="{{ '/' | relative_url }}">← All articles</a>
+  </nav>
+</article>

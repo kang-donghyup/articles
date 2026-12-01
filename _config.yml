@@ -1,0 +1,36 @@
+# The only personal setting. The site title and article bylines use this name.
+author: "강동협"
+lang: en
+description: "Independent articles and analysis on artificial intelligence, software, and technology."
+
+# GitHub Actions fills these from the Pages deployment settings automatically.
+url: ""
+baseurl: ""
+
+timezone: Asia/Seoul
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: true
+  hard_wrap: false
+  syntax_highlighter: rouge
+permalink: /articles/:title/
+future: false
+strict_front_matter: true
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: article
+
+exclude:
+  - README.md
+  - scripts
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .github
+  - .gitignore
+  - LICENSE

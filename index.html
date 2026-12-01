@@ -1,0 +1,19 @@
+---
+layout: default
+permalink: /
+---
+<header class="index-header">
+  <h1>{{ site.author | escape }}</h1>
+</header>
+<section class="article-index" aria-labelledby="articles-heading">
+  <h2 id="articles-heading">Articles</h2>
+  {% for post in site.posts %}
+  <article class="article-list-item"{% if post.lang %} lang="{{ post.lang | escape }}"{% endif %}>
+    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
+    <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+    {% assign summary = post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 220 %}
+    {% if summary != '' %}<p>{{ summary | escape }}</p>{% endif %}
+  </article>
+  {% endfor %}
+  {% if site.posts.size == 0 %}<p>No articles published yet.</p>{% endif %}
+</section>

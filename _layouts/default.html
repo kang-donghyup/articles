@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="{{ page.lang | default: site.lang | escape }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% include seo.html %}
+  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  {% if page.url != '/' %}
+  <header class="site-header">
+    <a class="site-name" href="{{ '/' | relative_url }}">{{ site.author | escape }}</a>
+    <a class="home-link" href="{{ '/' | relative_url }}">All articles</a>
+  </header>
+  {% endif %}
+  <main id="main" class="site-main">
+    {{ content }}
+  </main>
+  <footer class="site-footer">
+    <a href="{{ '/' | relative_url }}">{{ site.author | escape }}</a>
+  </footer>
+</body>
+</html>
