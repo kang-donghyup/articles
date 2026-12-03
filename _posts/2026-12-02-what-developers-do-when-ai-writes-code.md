@@ -16,11 +16,11 @@ That same month, **Frank Rousseau**, who develops Kitsu, a production management
 
 His five-person company had migrated approximately 300 frontend components, added 6,500 tests, addressed longstanding problems, and dispensed with individual manual code reviews for certain changes. He reported approximately 20,000 daily users and a monthly cost of $600 for three AI subscriptions.
 
-Both were describing real work, and neither experience can be explained by the amount of AI-generated code alone.
+For both developers, extensive automation was already a reality. What happened to their working lives depended on how they organized the work around it.
 
 **What happens to the work of developing software when much of its implementation is no longer performed by the developer?**
 
-*Disclosure: AI was used extensively in researching, synthesizing, drafting, and revising this article. The analysis draws on firsthand accounts and research published in 2026, prioritizing work actually observed during 2026 rather than treating the publication date of an older experiment as evidence of contemporary practice. It is not an original experiment or a systematic literature review.*
+*Disclosure: AI was used extensively in researching, synthesizing, drafting, and revising this article. This comparative analysis draws on firsthand accounts and research published in 2026, prioritizing work actually observed during 2026. It is an interpretive synthesis of selected evidence rather than an original experiment or systematic literature review.*
 
 ## 1. Developers are already delegating more than code writing
 
@@ -38,19 +38,17 @@ The [2026 Stack Overflow Developer Survey](https://survey.stackoverflow.co/2026/
 | Deploying or releasing software | 9.8% |
 | None of the survey's options | 16.4% |
 
-These are multiple-choice responses from a voluntary survey. They indicate whether an activity was delegated, not the proportion completed by AI, whether the work succeeded, or whether someone checked it. The question also includes AI tools other than autonomous agents.
+The voluntary survey allowed multiple responses and included both autonomous agents and other AI tools. Each response records whether someone delegated an activity. The extent of delegation, its success, and the human work involved require separate measurements.
 
 [JetBrains' survey of more than 15,000 professional developers](https://blog.jetbrains.com/research/2026/08/how-much-code-do-developers-really-let-agents-write/), conducted between May and July, found that more than half reported writing less than 20% of their code without AI assistance. About one in five reported writing none without assistance. Roughly 22% said agents generated more than 80% of their code entirely.
 
-Writing no code *without assistance* is not the same as writing no code *personally*. Neither response establishes that development as a whole has become autonomous.
+The wording matters here: a developer who writes every line with AI assistance can report writing no code *without assistance*. Fully generated code represents a different kind of automation, and both figures concern implementation specifically.
 
-In a separate Stack Overflow question, 34.7% of 12,039 respondents reported manually selecting files and documents to provide to AI. Others maintained personal notes or asked colleagues where information could be found. These are activities the proportion of AI-generated code does not capture; the survey does not establish that AI created them.
+In a separate Stack Overflow question, 34.7% of 12,039 respondents reported manually selecting files and documents to provide to AI. Others maintained personal notes or asked colleagues where information could be found. These activities, whether pre-existing or introduced by AI, take place outside the measurement of AI-generated code.
 
 Someone who delegates a task and returns an hour later to a finished implementation is in a different situation from someone who spends that hour directing the agent through every difficulty. Both can say AI wrote all their code.
 
-Three things therefore need to be distinguished: **humans writing less code, more code being produced, and less human labor being required to produce acceptable software.**
-
-The first two do not establish the third. Nor does the continued involvement of a human prove that automation has failed.
+**Humans writing less code, more code being produced, and less human labor being required to produce acceptable software are three separate outcomes.** Measuring the third requires accounting for the work involved in getting from an assignment to an acceptable result.
 
 ## 2. Developers who use the same technology are working in remarkably different ways
 
@@ -60,9 +58,9 @@ Individual developers and small teams provide useful comparisons: they must live
 
 In February, **Mitchell Hashimoto**, creator of Vagrant, Terraform, and Ghostty, described his approach in [My AI Adoption Journey](https://mitchellh.com/writing/my-ai-adoption-journey).
 
-He learned to delegate selected investigations and implementations while working on something else, reducing interruptions from agent notifications. The objective was not maximum agent activity but useful delegation that preserved his concentration.
+He learned to delegate selected investigations and implementations while working on something else, reducing interruptions from agent notifications. His aim was to reclaim uninterrupted time by delegating useful work.
 
-### Not every change requires the same kind of review
+### Matching review to the kind of change
 
 Rousseau's five-person team illustrates a different approach. The review process depends on the kind of change being made:
 
@@ -73,13 +71,13 @@ Rousseau's five-person team illustrates a different approach. The review process
 | Ordinary changes | AI-assisted review |
 | Critical code | Direct human review and iteration |
 
-Continuous integration (CI) automatically builds and checks changes. For larger cleanup work, Rousseau relies partly on the product manager to check the result before release. For critical code he retains direct review. His self-reported experience documents several degrees of automation in an operating business, not independently measured quality or labor savings.
+Continuous integration (CI) automatically builds and checks changes. For larger cleanup work, Rousseau relies partly on the product manager to check the result before release. For critical code he retains direct review. His account documents how an operating business uses several degrees of automation; its effects on quality and total labor remain to be measured independently.
 
 ### The maintainer who retains the final decision
 
 In [A Human in Control](https://daniel.haxx.se/blog/2026/06/10/a-human-in-control/), published in June, **Daniel Stenberg**, creator of the widely used networking tool curl, recognized that AI review can discover problems he misses while maintaining human judgment over accepted changes.
 
-A final human decision does not mean review labor has remained unchanged. AI can remove a lengthy investigation; it can also increase the number of changes that require the maintainer's attention.
+Retaining final authority leaves considerable room for automation. AI can remove a lengthy investigation; it can also increase the number of changes that require the maintainer's attention.
 
 ### The same person delegates differently in different projects
 
@@ -87,7 +85,7 @@ A final human decision does not mean review labor has remained unchanged. AI can
 
 His expectations differed between a Python type checker, a product frontend, and a script intended to extract some data. A degree of unsupervised implementation he considered acceptable in one project could be detrimental in another.
 
-The comparison is within the same person, although the projects are not controlled experimental conditions. The software's purpose, the consequences of failure, and the need for future maintenance all affect the appropriate level of involvement.
+The variation occurs within the same developer's work, across projects with different purposes, consequences of failure, and future maintenance requirements. All three can influence the appropriate level of involvement.
 
 ### Some experienced users also decide to stop
 
@@ -95,7 +93,7 @@ A developer writing as **Bustikiller** described [a month without AI](https://bl
 
 After intensive agent use, he found himself trying to understand several concurrent changes in an unfamiliar codebase. Implementation could finish quickly while his own review and comprehension delayed completion. A testing problem discovered by a colleague contributed to his decision to return to direct development.
 
-The account does not establish that stopping AI improved objective productivity. It shows that withdrawal is a real response to the costs of a workflow — one that studies of current agent users can miss.
+His experience provides a reason to study people who abandon agent-assisted workflows alongside those who continue using them. Whether his return to direct development improved objective productivity would require measurement.
 
 ## 3. The same people can experience both a lighter workload and demanding supervision
 
@@ -111,19 +109,19 @@ The overlap is particularly interesting.
 
 **101 of the 203 developers — approximately half the entire sample — reported both a reduction in workload and high mental demands in at least five supervisory activities.**
 
-This is a direct overlap within the same individuals, not a comparison of unrelated surveys. The study is an exploratory preprint using a non-random, self-report sample of current users; it does not measure working hours, establish effects on mental health, or represent people who have abandoned agents.
+These experiences occurred within the same individuals. The exploratory preprint relies on a non-random sample of current users reporting their own experiences. Working hours, mental health outcomes, and the experiences of former users would require additional evidence.
 
-The same research found that developers sometimes chose to do work themselves because they considered it faster or easier (59%), wanted to understand the problem or practice a skill (51%), or felt that explaining and correcting an agent's work would be more burdensome (38%). These are reported reasons, not measured speed comparisons.
+The same research found that developers sometimes chose to do work themselves because they considered it faster or easier (59%), wanted to understand the problem or practice a skill (51%), or felt that explaining and correcting an agent's work would be more burdensome (38%). Respondents were reporting their reasons for the choice.
 
-Success rates calculated from the tasks people choose to give agents do not capture the work they decide not to delegate. A productive workflow need not maximize the amount of AI involvement. It should make that involvement worthwhile.
+The work people delegate is therefore a selected portion of the work available to them. Their success with agents can depend partly on knowing when direct development is more worthwhile.
 
-## 4. Not reading the code and no longer needing to read it are different things
+## 4. What happens to the work that code review used to perform?
 
 Willison described accepting the output of familiar categories of AI work without personally reading the code in a [March interview](https://simonwillison.net/2026/Mar/14/pragmatic-summit/). Rousseau's experience shows that some changes can also reach a maintained product without individual manual review.
 
-This should not be dismissed as inherently irresponsible. Developers have long depended on software they have not personally inspected in its entirety. The purpose of a review matters more than the historical way in which it was performed.
+Developers have long depended on software they have never inspected in its entirety. A review serves a purpose, and there may be several ways to achieve that purpose.
 
-But consider five ways a developer could stop reading code changes.
+Consider five ways a developer could stop reading code changes.
 
 | What happens to the previous review? | Consequence |
 |---|---|
@@ -135,13 +133,13 @@ But consider five ways a developer could stop reading code changes.
 
 In every case, the original developer reads less code. The implications for total labor and quality differ, and several mechanisms may operate within one change.
 
-Automated replacement and redesign can genuinely eliminate manual labor. Transfer or postponement may also save total labor, but a reduction for the original developer does not establish it. And lowering the quality requirement can be sensible for a disposable script without demonstrating that the previous standard was met more efficiently.
+Automated replacement and redesign can genuinely eliminate manual labor. Transfer or postponement may save total labor as well, depending on the effort required at the new stage. For a disposable script, relaxing the quality requirement can be entirely sensible; it represents a different trade-off from achieving the original standard more efficiently.
 
 The same applies to an AI-generated financial report: moving reconciliation to another employee, automating it reliably, and simply no longer performing it are three different changes.
 
-**The question is not whether a particular human action has disappeared, but whether the function it served has been replaced, transferred, postponed, made unnecessary, or left unfulfilled.**
+**To understand what has been automated, follow the function of the original activity: has it been replaced, transferred, postponed, made unnecessary, or left unfulfilled?**
 
-## 5. The authority developers grant to AI does not necessarily reflect the work they are doing
+## 5. How developers grant authority to AI
 
 Do developers consistently adjust autonomy to the task? Wu and colleagues analyzed the variation in reported autonomy across eleven activities.
 
@@ -151,19 +149,17 @@ Do developers consistently adjust autonomy to the task? Wu and colleagues analyz
 | Differences between average activity categories | 2.1% |
 | Remaining variation | 70.3% |
 
-The 95% confidence intervals for the first two estimates were 22.7–32.7% and 0.4–4.8%. Broad categories such as debugging include tasks of very different risk, and much variation remains unexplained. Personal habits and permission settings may matter; this does not establish that task risk is unimportant.
+The 95% confidence intervals for the first two estimates were 22.7–32.7% and 0.4–4.8%. Personal habits and permission settings may help explain the pattern. Broad categories such as debugging include tasks of very different risk, leaving much of the variation unexplained and the role of task-specific risk open.
 
-Another finding is even more revealing. Of the 105 participants who said they carefully reviewed most or all generated code, 64 — approximately 61% — also reported frequently approving at least one kind of agent action without adequately reviewing it.
+Another finding concerns what developers actually inspect. Of the 105 participants who said they carefully reviewed most or all generated code, 64 — approximately 61% — also reported frequently approving at least one kind of agent action without adequately reviewing it.
 
-Inspecting the resulting code is not the same as inspecting what the agent did. Changes to the development environment, for instance, need not appear in the final code proposal.
+Reviewing a final patch reveals some of the agent's work. Actions affecting the development environment, for example, may leave no trace in the proposed code. The overlap in the survey illustrates two forms of supervision that can vary within the same workflow.
 
-This does not prove statistical independence or imply that every action requires approval. Of 175 free-text responses about conditions for greater autonomy, 104 mentioned permission boundaries, observability, or recoverability — concerns that better model accuracy alone does not resolve.
+Of 175 free-text responses about conditions for greater autonomy, 104 mentioned permission boundaries, observability, or recoverability. All three concern the environment in which models act, as well as the accuracy of the models themselves.
 
-Four questions should therefore be distinguished: what degree of autonomy is appropriate, what the developer thinks is appropriate, what authority the agent actually receives, and what can be established about the result.
+A developer may intend to retain control while routinely approving actions without examination. Another may allow independent execution within a restricted environment, with fewer interruptions and more effective control over the consequences. Comparing the two requires considering the authority the task warrants, the developer's intended permissions, the permissions actually granted, and what can be established about the result.
 
-A developer may intend to retain control while routinely approving actions without examination. Another may allow independent execution within a restricted environment, with fewer interruptions and more effective control over the consequences.
-
-**The number of times a person intervenes is not a reliable measure of how much control that person retains.**
+**Effective control depends on what the agent can do and what the developer can establish about its actions. Counting approvals alone gives a very incomplete picture.**
 
 ## 6. An agent can take longer to finish a task while saving its developer time
 
@@ -179,19 +175,19 @@ Consider a hypothetical task requiring 30 minutes of manual development. An agen
 
 The agent is slower at delivering A, yet the human has spent two-thirds less time performing A. Depending on what B accomplishes, the value of everything produced may be considerably greater.
 
-Now suppose that the agent frequently requires the developer's attention during those 30 minutes. Even if the actual interactions are brief, the developer may be unable to concentrate on B or comfortably leave the computer. Ten minutes of recorded interaction no longer describes the full cost.
+Now suppose that the agent frequently requires the developer's attention during those 30 minutes. Even if the actual interactions are brief, the developer may be unable to concentrate on B or comfortably leave the computer. Much of the waiting period has become constrained time.
 
-There are three distinct kinds of time: direct human work, time constrained by the need to remain available, and elapsed time until the task is complete. Other productive work performed during a waiting period must not be counted twice.
+This gives us three measures: direct human work, time constrained by the need to remain available, and elapsed time until the task is complete. Any independent work carried out during a waiting period belongs in the overall account of how the developer used that time, counted once.
 
-This explains Hashimoto's emphasis on uninterrupted time: an agent that frees a person from a task can be valuable even when it does not finish that task sooner.
+Hashimoto's emphasis on uninterrupted time makes sense in this light. An agent that frees someone to do other things can be valuable even when it takes longer to finish its own assignment.
 
 ## 7. Better models can produce more successful work and more problems to deal with
 
 In August, **Wes McKinney**, creator of pandas and co-creator of Apache Arrow, [described his three-person team's approach to agentic engineering](https://wesmckinney.com/blog/agentic-engineering-aug-2026/). The team was handling hundreds of changes per week, using tools for tracking work, coordinating agents, refining designs, and reviewing results. It retained human involvement in major engineering decisions.
 
-The reported results were not independently audited; the team used substantial AI resources and infrastructure. A small team is not necessarily low-cost. The contrast with Bustikiller is the difference between running many agents and absorbing their output.
+These are self-reported results achieved with substantial AI resources and infrastructure. The contrast with Bustikiller illustrates the difference between running many agents and organizing a workflow capable of absorbing their output.
 
-If a developer has an hour to review changes that each require ten minutes, producing sixty instead of six does not increase that capacity. Actual review costs vary, and automated verification or better task selection can reduce them. The capacity of one stage cannot be inferred from the speed of another.
+If a developer has an hour to review changes that each require ten minutes, the review capacity is six changes, whether agents produce six or sixty. Automated verification, better task selection, and improvements in the quality of changes could reduce the time required per review.
 
 There is a further implication. **Even a substantial improvement in AI reliability can be accompanied by an increase in the number of failures.**
 
@@ -203,7 +199,7 @@ There is a further implication. **Even a substantial improvement in AI reliabili
 
 At a fixed workload, expected failures are halved. If the improvement encourages three times as many attempts, expected failures rise from 20 to 30, while successes increase more than threefold.
 
-These are illustrative figures, not measured failure rates. Human rework may still decrease if each failure becomes cheaper or is recovered automatically. Successful changes may also need review. Better AI can therefore coexist with higher throughput and higher total review or repair costs, or it can reduce the original workload. The evidence does not establish how much of the observed variation this mechanism explains.
+The illustrative figures show why throughput, per-task reliability, and total human work can move in different directions. Rework may decrease if each failure becomes cheaper or the agent recovers automatically. Successful changes may also need review. How much this mechanism explains the workloads observed in practice remains an empirical question.
 
 ## 8. What happens when AI takes away all the easy work?
 
@@ -213,11 +209,11 @@ In October, **Adam Tornhill**, founder of CodeScene, described his ten-person te
 
 Previously, implementing a decision created a natural interval before the next difficult decision. With agents carrying out implementations rapidly, the next demanding question could arrive almost immediately.
 
-In a [follow-up article six days later](https://adamtornhill.substack.com/p/scaling-agentic-coding-as-if-people), Tornhill described limiting himself to one concentration-intensive task at a time, delegating less demanding work to other agents. Neither his speed estimate nor the effectiveness of this arrangement has been independently measured.
+In a [follow-up article six days later](https://adamtornhill.substack.com/p/scaling-agentic-coding-as-if-people), Tornhill described limiting himself to one concentration-intensive task at a time, delegating less demanding work to other agents. The account supplies his own estimates and observations of this arrangement.
 
 Samuel Oladipupo had already described a similar phenomenon in a [September article](https://hackernoon.com/ai-didnt-make-developer-work-easier-it-removed-the-easy-parts): familiar implementation work could provide periods of comparatively low mental demand between difficult problems.
 
-Willison had [described exhaustion from running several agents](https://simonwillison.net/2026/Apr/2/lennys-podcast/) in April; in November he described the disappearance of easy work itself. These are observations by the same person, not independent replications.
+Willison had [described exhaustion from running several agents](https://simonwillison.net/2026/Apr/2/lennys-podcast/) in April; his November account identifies another aspect of his experience, the disappearance of easy work itself.
 
 ### A perfectly successful automation can change the intensity of the job
 
@@ -230,27 +226,27 @@ Imagine an eight-hour workday divided equally between routine work and demanding
 | Automate routine work and add demanding work | 0 h | 8 h | 0 h | 100% |
 | Automate half of both kinds of work | 2 h | 2 h | 4 h | 50% |
 
-In the second scenario, labor is halved, but every remaining hour is demanding. Four genuinely free hours may still be an enormous benefit. In the third, demanding work doubles without increasing the working day. In the fourth, labor falls while the mix of work stays the same. The differences arise from which tasks disappear and what happens to the saved time, not from AI reliability.
+In the second scenario, labor is halved, but every remaining hour is demanding. Four genuinely free hours may still be an enormous benefit. In the third, demanding work doubles without increasing the working day. In the fourth, labor falls while the mix of work stays the same. All four scenarios assume reliable automation; the differences arise from which tasks disappear and how the saved time is used.
 
-Three separate mechanisms can therefore change the average intensity of human work:
+Three mechanisms can change the average intensity of human work:
 
 - Some kinds of work disappear more rapidly than others, changing the composition of the job.
 - The remaining tasks themselves become easier with AI assistance, or more demanding because of changing requirements.
 - New work appears, including additional development, supervision, verification, and rework.
 
-The first mechanism can operate without the other two. It is a consequence of successful, selective automation, not necessarily a consequence of deficient AI.
+The first mechanism can operate on its own, as a direct consequence of successful, selective automation.
 
-### Four difficult hours in succession are not the same as four difficult hours distributed throughout the day
+### The sequence of demanding work matters
 
-Routine work is not equivalent to actual rest, and people find different activities relaxing. The accounts do not measure its restorative value or the effect of its removal on fatigue and errors. They do identify a form of pacing that measures of software output miss.
+Four difficult hours spread throughout the day can be a very different experience from four consecutive hours. Willison and Tornhill describe a kind of pacing that measures of software output miss. The restorative value of routine work varies by activity and person, and establishing its effect on fatigue or errors would require direct measurement.
 
-Accenture's 2026 report [Work that matters](https://www.accenture.com/content/dam/accenture/final/accenture-com/document-fy27/q1/Accenture-Future-of-Work-Report.pdf) modeled cognitive intensity across 830 occupations and estimated increases in the demands of residual human work in more than 60% of them. It did not measure individual fatigue longitudinally or establish prevalence among developers.
+Accenture's 2026 report [Work that matters](https://www.accenture.com/content/dam/accenture/final/accenture-com/document-fy27/q1/Accenture-Future-of-Work-Report.pdf) modeled cognitive intensity across 830 occupations and estimated increases in the demands of residual human work in more than 60% of them. These are occupation-level estimates; longitudinal measurements of individual fatigue and developer-specific prevalence remain to be established.
 
-Conversely, most respondents in Wu's survey reported lower mental effort for their tasks. AI may also make difficult work easier, and some people prefer complex problems to repetitive implementation.
+Most respondents in Wu's survey, meanwhile, reported lower mental effort for their tasks. AI may make difficult work easier, and some people prefer complex problems to repetitive implementation.
 
-The evidence reviewed here does not isolate the removal of easier tasks in a longitudinal study of modern agent-assisted work while measuring recovery and performance. Its magnitude and prevalence remain open questions. The solution need not be preserving unnecessary work: actual free time, opportunities to recover, and better support for difficult tasks may be more valuable.
+Establishing how widespread the selective-removal effect is would require following modern agent users over time, measuring the changing composition of their work, their recovery, and their performance. If the problem is inadequate recovery, actual free time and better support for difficult tasks could be considerably more valuable than preserving unnecessary work.
 
-**Reducing the amount of human labor and making the remaining human labor sustainable are different problems.** Better models alone do not guarantee that both will be solved.
+**Reducing the amount of human labor and making the remaining human labor sustainable are different problems.** They require attention to the organization of work as well as the capabilities of the models.
 
 ## 9. What happens to the time that AI saves?
 
@@ -267,13 +263,13 @@ LeadDev's [Engineering Team Performance Report 2026](https://leaddev.com/wp-cont
 | Writing code | 7% |
 | No bottleneck | 4% |
 
-These are selected categories, not the full distribution. A separate question found that respondents were spending more weekly time on new features (46%), existing code quality improvements (32%), testing and quality assurance (28%), and documentation (26%).
+The table shows selected responses. A separate question found that respondents were spending more weekly time on new features (46%), existing code quality improvements (32%), testing and quality assurance (28%), and documentation (26%).
 
-The sample favored managers and large organizations. The figures are self-reports, not time logs, and the overlap between questions is unknown. Review bottlenecks do not imply that all of a developer's time has shifted to review.
+The sample favored managers and large organizations. Both questions elicit perceptions of work, and the available figures leave the overlap between responses and the allocation of actual working hours unknown.
 
-Nor should every difficulty be attributed to AI. In the [2026 Stack Overflow survey](https://survey.stackoverflow.co/2026/work/data), approximately 69% of those who identified unclear requirements as a source of difficulty and answered a follow-up question said AI had not contributed to that particular difficulty. The corresponding figure for inefficient processes and coordination was similar. These are conditional perceptions of causes, not a causal study excluding indirect effects.
+Many of these difficulties also predate AI adoption. In the [2026 Stack Overflow survey](https://survey.stackoverflow.co/2026/work/data), approximately 69% of those who identified unclear requirements as a source of difficulty and answered a follow-up question said AI had not contributed to that particular difficulty. The corresponding figure for inefficient processes and coordination was similar. These responses describe the developers' own attribution of difficulties, leaving indirect causal effects open.
 
-Accelerating one stage can expose pre-existing problems in another. New work may also be valuable, but more activity is not itself evidence of more value.
+Accelerating one stage can expose pre-existing problems in another. How the time saved is spent determines much of the benefit, whether that means solving more valuable problems, improving quality, or giving people more time away from work.
 
 ## 10. The boundary of delegation is changing within the same year
 
@@ -281,11 +277,11 @@ In October, **Chris Wellons**, developer of w64devkit, [described replacing the 
 
 He spent approximately 20 minutes preparing requirements, two hours on AI-assisted implementation, and another two hours reviewing the result. He compared its output with that of the previous generator, used the replacement to generate his website, and made subsequent corrections. The new program required no external dependencies. He distinguished the quality achieved with newer models from his earlier experiences in 2026.
 
-His estimate that manual development would have taken weeks is not a measured comparison. But a real tool replaced part of his own software infrastructure: a well-defined task with an established reference for checking the result.
+Wellons estimated that manual development would have taken weeks. The tangible result was a replacement for part of his own software infrastructure, produced in a matter of hours on a well-defined task with an established reference for checking it.
 
 Evidence of increased throughput also exists at an organizational level. A [July study by Murphy-Hill, Butler, and Savelieva](https://arxiv.org/html/2607.01418v1) analyzed Microsoft's early-2026 rollout of Claude Code and GitHub Copilot CLI. The authors estimated an increase of about 24% in daily merged pull requests per adopter relative to a modeled counterfactual over a 115-day post-adoption window (95% credible interval: +14.5% to +33.7%).
 
-This positive result concerns accepted changes. The non-randomized study does not establish their value, long-term quality, or associated labor savings.
+The non-randomized study provides evidence about the throughput of accepted changes. Assessing their value, long-term quality, and associated labor savings would require further measures.
 
 At a different scale, [OpenAI's November report on research acceleration](https://openai.com/index/research-acceleration-jagged-frontier/) described changes in estimated autonomous task success between March and October:
 
@@ -294,25 +290,25 @@ At a different scale, [OpenAI's November report on research acceleration](https:
 | 2–4 hours | 23% | 46% |
 | 4–8 hours | 13% | 35% |
 
-These are internal estimates for research tasks, not controlled comparisons of identical assignments. Models, tools, tasks, and resources changed. Median daily usage per researcher in October was equivalent to $2,400 at API list prices, not necessarily actual expenditure. The point is not that individuals can reproduce the environment, but that the boundary of autonomy moved even within 2026.
+The internal estimates span different research tasks, models, tools, and resource levels. Median daily usage per researcher in October was equivalent to $2,400 at API list prices, a valuation distinct from actual expenditure. Within this particular environment, the boundary of autonomy shifted considerably during 2026.
 
-At the same time, Willison's account of the disappearance of easy work was recorded in November. Tornhill's was published in October. Their experiences cannot be explained away simply as the product of early, inadequate models. The problem can arise in part because automation becomes more capable.
+Willison's account of the disappearance of easy work was recorded in November; Tornhill's was published in October. Their experiences belong to the same period of expanding model capability. The disappearance of easy work can itself be a consequence of that expansion.
 
 ## 11. Producing software and preserving the ability to work on it
 
 Software development traditionally produces at least two things: software and some of the knowledge needed to work on that software later.
 
-Implementing a feature can reveal undocumented assumptions and interactions between components. An agent can produce a good result without the developer acquiring that knowledge. This may matter little for a disposable utility and greatly for a system requiring repeated modification.
+Implementing a feature can reveal undocumented assumptions and interactions between components. An agent can produce a good result while leaving the developer unfamiliar with those details. This may matter little for a disposable utility and greatly for a system requiring repeated modification.
 
-This issue is not new. [Margaret-Anne Storey's June discussion of technical, cognitive, and intent debt](https://doi.org/10.1145/3807966) and [Tavantzis and colleagues' October study of practitioners' accounts of cognitive debt](https://arxiv.org/html/2610.37888v1) distinguish properties of software itself from gaps in the understanding required to work on it. These publications offer conceptual grounding, not a measured rate of knowledge loss among late-2026 agent users.
+[Margaret-Anne Storey's June discussion of technical, cognitive, and intent debt](https://doi.org/10.1145/3807966) and [Tavantzis and colleagues' October study of practitioners' accounts of cognitive debt](https://arxiv.org/html/2610.37888v1) offer conceptual grounding for this issue. They distinguish properties of software itself from gaps in the understanding required to work on it. Quantifying knowledge loss among late-2026 agent users would be a separate empirical undertaking.
 
-Three questions need to be distinguished: whether the software is good today, whether the developer understands it today, and whether someone can obtain and apply the necessary knowledge when an unexpected problem arises tomorrow.
+The relevant questions concern the software's current quality, the developer's current understanding, and the ability to obtain and apply the necessary knowledge when an unexpected problem arises tomorrow.
 
-Tests, design records, tools, and other people can make relevant knowledge recoverable. AI can help develop understanding, and manually writing code does not guarantee it. What matters is whether the capacity to intervene exists when needed and what it costs to obtain.
+Tests, design records, tools, and other people can make relevant knowledge recoverable. AI can help develop understanding, just as manual implementation can leave gaps in it. What matters is whether the capacity to intervene exists when needed and what it costs to obtain.
 
 This suggests an important feedback relationship. How work is delegated today may change how much can be delegated tomorrow. If useful knowledge and effective verification accumulate, the cost of accepting future changes can decline. If developers repeatedly have to reconstruct unfamiliar systems, the cost can rise. Sustained fatigue and limited recovery may also affect the capacity available for future decisions.
 
-The 2026 evidence does not establish the direction or size of these long-term effects. They require tracking subsequent changes, not extrapolating from individual successful sessions.
+Establishing the direction and size of these long-term effects requires tracking subsequent changes and the conditions under which they are made.
 
 ## 12. How should the new ways of working be compared?
 
@@ -328,23 +324,21 @@ The evidence points to several questions that should be answered together:
 | Intensity and pacing | What remains, and how continuously must demanding work be performed? |
 | Future intervention | Can someone understand and change the system when required? |
 
-This is an interpretive synthesis of the evidence, not a validated causal model or a claim that all these distinctions are new.
+Taken together, these dimensions offer a framework for comparing workflows. Testing their relationships and predictive value is a task for future research.
 
 Compare the human work required for acceptable results: requirements, direction, review, correction, integration, and subsequent consequences. Include unsuccessful attempts. Account separately for compute, setup and maintenance, and time during which people cannot freely do something else.
 
-Then establish whether the results actually meet comparable quality standards. Applying the same criteria is not evidence that both approaches satisfied them. Nor is the absence of a statistically significant difference proof of equivalent quality.
+Then establish whether the results actually meet comparable quality standards. That requires evidence of achieved quality under both approaches, and statistical comparisons designed to establish equivalence where equivalence is claimed.
 
 Compare against the actual human workflow, including its errors and costs. Removing labor at comparable quality and enabling previously unaffordable work are distinct, legitimate benefits.
 
-Measure the composition and sequence of remaining work as well. Total hours conceal differences in opportunities to recover; fatigue alone cannot establish which tasks or changes caused it.
+Measure the composition and sequence of remaining work as well. Total hours conceal differences in opportunities to recover; attributing fatigue to particular activities requires tracking what people do and how those activities change.
 
 ## Conclusion
 
-By late 2026, developers were organizing their work in strikingly different ways. Some managed multiple agents, some delegated selectively, some stopped reading particular kinds of code, and some returned to direct development. These need not represent different stages on one path toward an optimal workflow.
+By late 2026, developers were organizing their work in strikingly different ways. Some managed multiple agents, some delegated selectively, some stopped reading particular kinds of code, and some returned to direct development. Their choices reflect the different requirements of their projects and the costs of their respective workflows.
 
-The most revealing observation is not that AI sometimes creates additional work. It is that even when AI successfully eliminates work, the nature of the work that remains can change.
-
-An easier implementation need not produce an easier working day. An increase in autonomous execution need not eliminate the need for human judgment. And an increase in software production need not give developers more control over their time.
+The most revealing consequence of successful automation may be the change in the nature of the work that remains. A developer can produce considerably more software while spending a greater share of the day on difficult decisions, giving attention to several agents, or checking results. Another can use the same capabilities to reclaim substantial uninterrupted time.
 
 A system that removes tedious labor, makes difficult work easier, preserves future intervention capacity, and gives people more control over their time would be an extraordinary achievement. That is a more demanding objective than maximizing the proportion of AI-generated code.
 
@@ -352,4 +346,4 @@ A system that removes tedious labor, makes difficult work easier, preserves futu
 
 ---
 
-*Scope and limitations: All cited publications appeared in 2026. The main empirical evidence concerns observations from 2026; material with mixed or uncertain observation dates is used only for conceptual or methodological context. Different model generations, resource environments, and tasks are not interchangeable. Several papers are preprints. Voluntary surveys are not representative population estimates, and firsthand accounts and corporate reports are not independent quality or labor audits. Illustrative calculations are hypothetical; the proposed relationships concerning work intensity, recovery, and future intervention capacity have not been established as causal effects. Original sources are linked throughout.*
+*Scope and limitations: All cited publications appeared in 2026. The main empirical evidence concerns observations from 2026; material with mixed or uncertain observation dates provides conceptual or methodological context. Findings concern particular model generations, resource environments, and tasks. Several papers are preprints. Voluntary surveys have selection limitations; firsthand accounts and corporate reports generally rely on self-reported outcomes. Calculations use hypothetical examples. The proposed relationships concerning work intensity, recovery, and future intervention capacity require direct causal investigation. Original sources are linked throughout.*
