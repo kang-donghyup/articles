@@ -87,4 +87,4 @@ Reconcile `TOPICS.md` when an article is completed or published, when substantiv
 
 When committing changes, inspect the recent Git log and follow the repository's established message style. The current convention is a concise English subject beginning with a capitalized imperative verb, such as `Add`, `Refine`, or `Publish`, without a trailing period. Article publication commits may use `Publish article: <title>`.
 
-Describe the final change in the subject. Add a body when context or validation details are useful. Review the intended changes and include only the files belonging to the requested work. Commit and push when requested by the user, preserving unrelated changes and existing history.
+At the end of each task that changes repository files, provide a single-line English commit message describing the completed changes in this style. The user handles committing and pushing. Review the intended changes so the suggested message accurately reflects the requested work.
