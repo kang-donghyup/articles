@@ -37,3 +37,13 @@ Write an English-language article based on the thoroughly reviewed paper. Preser
 ```text
 Verify that the paper's central arguments and intellectual contributions have been fully preserved. Identify and directly correct defensive prose, unnatural English, unnecessary repetition, and disclaimers that violate the common guidelines.
 ```
+
+## 6. Review and Update the Editorial Agenda
+
+```text
+Review the completed or substantially revised articles together with the relevant earlier articles and the current TOPICS.md.
+
+Identify questions already answered or partly incorporated, candidates that should change direction or gain a stronger research basis, and genuinely new questions. Distinguish independent questions even when topics share terminology, sources, or cases.
+
+Update TOPICS.md using the editorial agenda review procedure in WRITING_GUIDELINES.md. Preserve stable IDs, specify the remaining contribution of affected topics, and briefly record the reasons for changes. Follow the user's decisions on mergers, exclusions, and publication priorities.
+```
