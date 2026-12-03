@@ -3,16 +3,28 @@ layout: default
 permalink: /
 ---
 <header class="index-header">
-  <h1>{{ site.author | escape }}</h1>
+  <p class="eyebrow">Articles</p>
+  <h1>AI, software,<br>and human work.</h1>
+  <p class="index-intro">{{ site.description | escape }}</p>
 </header>
-<section class="article-index" aria-labelledby="articles-heading">
-  <h2 id="articles-heading">Articles</h2>
+<section id="articles" class="article-index" aria-labelledby="articles-heading">
+  <div class="index-heading">
+    <h2 id="articles-heading">All articles</h2>
+    <span>{{ site.posts.size }} article{% if site.posts.size != 1 %}s{% endif %}</span>
+  </div>
   {% for post in site.posts %}
+  {% assign word_count = post.content | strip_html | number_of_words %}
+  {% assign reading_minutes = word_count | plus: 219 | divided_by: 220 | at_least: 1 %}
   <article class="article-list-item"{% if post.lang %} lang="{{ post.lang | escape }}"{% endif %}>
-    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
-    <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
-    {% assign summary = post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 220 %}
-    {% if summary != '' %}<p>{{ summary | escape }}</p>{% endif %}
+    <div class="article-list-meta">
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
+      <span>About {{ reading_minutes }} min read</span>
+    </div>
+    <div class="article-list-copy">
+      <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+      {% assign summary = post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 260 %}
+      {% if summary != '' %}<p>{{ summary | escape }}</p>{% endif %}
+    </div>
   </article>
   {% endfor %}
   {% if site.posts.size == 0 %}<p>No articles published yet.</p>{% endif %}

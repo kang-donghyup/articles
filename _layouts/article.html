@@ -2,18 +2,54 @@
 layout: default
 ---
 <article class="article">
+  {% assign word_count = content | strip_html | number_of_words %}
+  {% assign reading_minutes = word_count | plus: 219 | divided_by: 220 | at_least: 1 %}
   <header class="article-header">
     <h1>{{ page.title | escape }}</h1>
     <div class="article-meta">
       <span class="byline">{{ site.author | escape }}</span>
       <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+      <span>About {{ reading_minutes }} min read</span>
       {% if page.last_modified_at %}<span class="updated">Updated <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: "%B %-d, %Y" }}</time></span>{% endif %}
     </div>
   </header>
+  {% assign sections = content | split: '<h2' %}
+  {% if sections.size > 1 %}
+  <details class="article-toc">
+    <summary>In this article</summary>
+    <nav aria-label="Article sections">
+      <ul>
+        {% for section in sections offset: 1 %}
+        {% assign heading = section | split: '</h2>' | first %}
+        {% assign heading_id = heading | split: 'id="' | last | split: '"' | first %}
+        {% assign heading_title = heading | prepend: '<h2' | strip_html | strip %}
+        <li><a href="#{{ heading_id | escape }}">{{ heading_title }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+  </details>
+  {% endif %}
   <div class="article-body">
-    {{ content }}
+    {% capture table_start %}<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>{% endcapture %}
+    {{ content | replace: '<table>', table_start | replace: '</table>', '</table></div>' }}
   </div>
   <nav class="article-end" aria-label="Article navigation">
-    <a href="{{ '/' | relative_url }}">← All articles</a>
+    <a class="back-link" href="{{ '/' | relative_url }}">All articles</a>
+    {% if page.previous or page.next %}
+    <div class="adjacent-articles">
+      {% if page.previous %}
+      <a href="{{ page.previous.url | relative_url }}">
+        <span>Previous article</span>
+        <strong>{{ page.previous.title | escape }}</strong>
+      </a>
+      {% endif %}
+      {% if page.next %}
+      <a href="{{ page.next.url | relative_url }}">
+        <span>Next article</span>
+        <strong>{{ page.next.title | escape }}</strong>
+      </a>
+      {% endif %}
+    </div>
+    {% endif %}
   </nav>
 </article>

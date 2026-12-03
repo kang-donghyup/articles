@@ -32,7 +32,7 @@ Develop a standalone analytical article from the thoroughly reviewed paper. Reco
 
 Let the author's analysis drive the article and use sources to support it. Remove sequences of literature summaries, unnecessary methodological exposition, remnants of the review process, and redundant arguments.
 
-The length of the article should be proportional to the intellectual substance it needs to convey. Preserve analytical depth when improving readability.
+Aim for approximately 4,200 English words per finished article, generally within 4,000–4,500 words, so articles remain comparable in length. Count the article body, including headings and tables, excluding front matter, Markdown formatting, and link destinations. Preserve substantive arguments, necessary evidence, and thought experiments when editing for length. Reach the target through clear structure and removal of repetition; develop passages further where the argument needs additional substance.
 
 ## 5. Argumentative Strength and Precision
 

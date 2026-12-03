@@ -1,7 +1,7 @@
 # The only personal setting. The site title and article bylines use this name.
-author: "강동협"
+author: "donghyup"
 lang: en
-description: "Independent articles and analysis on artificial intelligence, software, and technology."
+description: "Articles and analysis on artificial intelligence, software, and technology."
 
 # GitHub Actions fills these from the Pages deployment settings automatically.
 url: ""

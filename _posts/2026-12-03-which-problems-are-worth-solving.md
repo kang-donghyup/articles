@@ -16,17 +16,15 @@ The AI contributed to the resulting mathematical progress. The researchers used 
 
 That same month, a different group published [The Problem Is the Problem: Towards Scalable Mathematical Discovery](https://arxiv.org/abs/2608.16977). Their system was designed to find mathematical problems in the literature, attempt solutions, and recommend promising results. Rather than supplying an individual problem, the researchers could specify an area of mathematics and let the system discover problems within it.
 
-One study illustrates the value of human direction in research that AI is capable of performing. The other demonstrates that some of the work of finding and choosing problems can itself be automated. Both report genuine mathematical progress in preprints describing particular research settings. The reproducibility of those results across other domains remains an open question.
+These preprints describe mathematical progress through different divisions of work. In one, humans changed the question; in the other, a system searched for questions to pursue. As AI takes on more of the investigation, the significance of its work depends increasingly on which problems it attempts and what their solutions establish.
 
-**If producing solutions becomes substantially easier, what determines whether those solutions are worth producing in the first place?**
+*AI was used extensively in researching, synthesizing, drafting, and revising this article. The analysis draws on selected firsthand accounts and research published in 2026, including studies of earlier tools and historical observations.*
 
-*Disclosure: AI was used extensively in researching, synthesizing, drafting, and revising this article. This is a critical synthesis of selected firsthand accounts and research published in 2026, rather than an original experiment or systematic literature review.*
-
-## 1. The work that goes into discovering something
+## Discovery involves decisions about what to investigate
 
 Most evaluations of AI begin with a question or assignment. Someone has already decided what the system should investigate, often with a way of checking whether its answer is correct.
 
-These evaluations can demonstrate extraordinary capabilities. They leave another question unanswered: could the system have identified the assignment itself, recognized its importance, or discovered a more important question in the course of solving it?
+Success demonstrates the ability to carry out that assignment. Identifying it, recognizing its importance, and discovering a better question during the investigation require further decisions.
 
 Consider a company that is losing customers. It might ask an AI to develop a more effective recommendation system, reduce loading times, analyze complaints, or investigate why customers leave. The first three assignments already contain assumptions about where useful work might be done. The fourth leaves considerably more open.
 
@@ -50,35 +48,31 @@ Scientists are already delegating some of these activities. OpenAI's [November 2
 
 In the report's subset of 28,319 messages concerning five ideation activities, the average proportion requesting AI to formulate a target was 85.1% for literature-gap identification and 69.3% for brainstorming research directions. For hypothesis generation, 72.6% instead contained a target supplied by the scientist.
 
-The provider used automated classification to estimate these task-specific averages across participating scientists. The figures describe requests for assistance; independent origination, adoption, and usefulness of discoveries would require separate measurements.
+The provider estimated these task-specific averages through automated classification across participating scientists. They document requests for help in determining what to investigate, without following the proposals through adoption or evaluating the resulting discoveries.
 
-Scientists are using AI to help determine what to investigate. How well the resulting proposals serve their research is a further question.
-
-## 2. Sometimes the important discovery changes the original question
+## An investigation can reveal a better question
 
 The Grothendieck constant investigation is worth examining more closely.
 
 The team led the system through different mathematical approaches. When attempts at improving an upper bound encountered a recurring obstacle, that obstacle became the subject of a new investigation. The researchers also describe intervening when progress on a restricted case was being confused with progress on the more general problem.
 
-The decisive intervention concerned what the accumulated results meant. Recognizing their implications changed the work the system needed to perform.
-
-The research history documents a productive change of direction and the subsequent technical work performed with AI. Establishing whether the system would have reached the same direction independently would require a matched autonomous run.
+Interpreting the accumulated results changed the work the system needed to perform. The recorded sequence establishes the researchers' intervention and the subsequent AI-assisted progress. It leaves the counterfactual outcome of a fully autonomous investigation undetermined.
 
 A different kind of intervention appears in [Slava Krushkal's September paper on four-dimensional topology](https://arxiv.org/abs/2609.25198). Krushkal, a mathematician at the University of Virginia, introduced a concept called collision rank. It allowed questions arising in the study of four-dimensional spaces to be investigated through properties of mathematical groups.
 
-In a [November interview](https://as.virginia.edu/news/ai-transforms-mathematics-uva-researcher-sees-collaboration-key), he described supplying the mathematical reformulation and using AI to explore the resulting problem space. The work produced new examples relevant to the original topology question. The attribution of the division of labor is his account, and the mathematical paper is a preprint.
+In a [November interview](https://as.virginia.edu/news/ai-transforms-mathematics-uva-researcher-sees-collaboration-key), Krushkal described supplying the mathematical reformulation and using AI to explore the resulting problem space. His preprint presents new examples relevant to the original topology question; the interview supplies his account of the division of labor.
 
 The human contributions differed: one involved interpreting failed attempts and changing direction; the other involved connecting mathematical fields to make a different kind of investigation possible. In either case, counting the final text or calculations would reveal little about those decisions.
 
-The value of these contributions depends on the validity of the connection, the evidence for changing direction, and the progress made possible by pursuing the new question.
+Their contributions made different investigations possible. The mathematical connection and the interpretation of the failed attempts mattered through the progress they enabled.
 
-## 3. What happens to interesting ideas when researchers try them?
+## Attractive ideas face a further test in execution
 
 In November, Xuemei Gu and Mario Krenn published [a study of AI-generated scientific ideas in PNAS](https://doi.org/10.1073/pnas.2611349123). More than 100 research group leaders evaluated over 4,400 ideas personalized to their research interests.
 
 The mean interest rating was 2.40 out of 5. About 24.9% received ratings of four or five. Providing the model with concept combinations extracted from a large scientific knowledge graph yielded similar average interest to the simpler GPT baseline using publication titles.
 
-A substantial number of the ideas interested actual scientists. More elaborate combinations offered little advantage on that measure. Whether an interesting proposal leads to a useful result takes a different kind of investigation.
+Interest from scientists gives a proposal a reason to be investigated. Carrying it out tests whether that initial promise survives contact with the problem.
 
 A particularly informative experiment was published at ICLR 2026. In [The Ideation–Execution Gap](https://openreview.net/forum?id=Fllp8l6Puy), Chenglei Si and colleagues moved beyond evaluating research proposals and asked researchers to carry them out. Forty-three completed the assigned projects, spending an average of 103 hours each. Nineteen projects originated from human proposals and 24 from AI proposals.
 
@@ -93,27 +87,25 @@ The mean ratings changed as follows:
 
 These are mean ratings on ten-point scales. The declines for AI-origin ideas relative to human-origin ideas were statistically significant on all four criteria after the study's adjustment for multiple comparisons. At the project level, the final between-group differences remained statistically inconclusive: the study could establish neither a difference in final quality nor equivalence.
 
-The experiment used Claude 3.5 Sonnet and concerned a particular area of language-model research, with a limited sample and different reviewers at the proposal and completion stages. Its findings describe that earlier generation of AI.
-
-Its value lies in measuring how the apparent quality of an idea changes when someone actually tries it. The contemporary comparison remains open.
+The experiment followed proposals through execution in a particular area of language-model research, using Claude 3.5 Sonnet. Its limited sample and different reviewers at the two stages affect interpretation of the ratings. The results concern that earlier model generation.
 
 Imagine a research proposal that connects two fields in a way nobody has attempted. The connection sounds remarkable. After six months of work, the researcher discovers that a condition necessary for the connection to hold is almost never satisfied. The project has revealed a limitation of a seemingly novel idea.
 
-That can happen to anyone. A convincing proposal is an invitation to investigate; execution may change the evaluation considerably.
+The proposal's apparent originality would have concealed a condition essential to its success. Execution exposed what the initial evaluation missed.
 
-## 4. A system can recognize a good question without being able to come up with it
+## Generating a direction and recognizing its value
 
 Another November preprint, [IdeaTaste](https://arxiv.org/abs/2611.03424), compared AI research proposals with work that researchers actually published in 2026. The systems had access to a literature corpus restricted to material available before that year. The evaluation covered six models, four research areas, and more than 90,000 proposals.
 
 Relative to the study's human reference levels, the models achieved approximately 26% of the citation matching and 18% of the idea matching. Both are normalized similarity measures. Experts evaluating a subset of the proposals also identified a greater deficit in anticipated success than in presentation quality.
 
-A valuable question could be one that researchers have neglected, while a widely pursued question could turn out to be unproductive. Matching later publications measures similarity to observed research choices under particular conditions. Establishing the value of those choices requires further evidence.
+Those measures assess resemblance to observed research choices. A neglected question could be valuable, and a widely pursued question could prove unproductive. Similarity to published work and scientific importance are separate properties.
 
 A more specific distinction emerges in [Re-Search](https://arxiv.org/abs/2611.14487), published later that month. The authors constructed a questioning game from 200 ICML papers. Given a problem, models could ask questions and receive binary feedback to help reconstruct a known research solution.
 
 Some of the models performed much better when supplied with additional candidate questions and hypotheses. They could select useful questions that they had difficulty generating themselves.
 
-The game used an answer already known to the evaluators and artificial feedback. Within that controlled setting, the intervention isolates a capability an end-to-end score would conceal. Discovering important new scientific problems presents a broader challenge.
+Because the game used known answers and artificial feedback, supplying candidates isolated the ability to select among questions from the ability to generate them. An overall success score would conceal that difference.
 
 Consider two systems investigating a problem:
 
@@ -127,13 +119,11 @@ Both systems judge the available options equally well. System A simply never con
 
 Now imagine that both systems consider all four directions, but only one chooses the fourth. That is a different problem requiring a different improvement.
 
-Better generation, better selection, and better recognition of when the available options are inadequate are distinct capabilities. A person can make a valuable contribution by identifying an alternative an AI did not consider, even when the AI would have recognized its value if it had been presented with it. The opposite division of labor is possible as well.
+Generating useful directions, selecting among them, and recognizing an inadequate set of options are distinct capabilities. Introducing an overlooked alternative can make a substantive contribution even when a collaborator would have recognized its value immediately.
 
-## 5. AI is already making research decisions, sometimes more efficiently than experts
+## AI can search for questions and choose experiments
 
-Research systems are beginning to perform several of these activities together.
-
-The mathematical discovery system introduced in August is a direct counterexample. Zheng and colleagues' [Find, Attempt, and Recommend pipeline](https://arxiv.org/abs/2608.16977) searched a corpus of mathematical papers for unresolved questions, attempted their solutions, and screened the resulting work.
+The work of generating and selecting research directions can itself be automated. Zheng and colleagues' [Find, Attempt, and Recommend pipeline](https://arxiv.org/abs/2608.16977), introduced in August, searched mathematical papers for unresolved questions, attempted solutions, and screened the resulting work.
 
 In its combinatorics pilot, the authors reported:
 
@@ -147,35 +137,33 @@ In its combinatorics pilot, the authors reported:
 | Results retained after further grading | 77 |
 | Selected results manually checked by the authors | 15 |
 
-All 15 checked results were judged mathematically correct by the authors, although one had already been established elsewhere. The authors selected that subset for interest. Estimating the correctness and novelty of all 77 recommended results or all 598 candidates would require broader verification.
+The authors selected those 15 results for interest and judged all mathematically correct, although one was already known. That correctness judgment applies to the selected subset; it supplies no overall correctness or novelty rate for the 77 recommendations or 598 candidates.
 
 The system performed real work in identifying which questions to attempt and which outcomes deserved attention. The choice of combinatorics as the field of inquiry remained an upstream decision.
 
-Experimental judgment can also be evaluated separately from implementation. In October, [TasteVal](https://arxiv.org/abs/2610.06824v2) compared AI systems with 24 human experts across eight machine-learning research problems. A fixed coding agent implemented the experiments; the participants decided what to try and how to interpret the results.
+In October, [TasteVal](https://arxiv.org/abs/2610.06824v2) separated experimental judgment from implementation. It compared AI systems with 24 human experts on eight supplied machine-learning research problems with measurable feedback. A fixed coding agent implemented the experiments; participants decided what to try and how to interpret the results.
 
 Claude Opus 5.5 achieved an estimated experimental-compute efficiency multiplier of 2.30 relative to the study's expert baseline (95% confidence interval: 1.15–4.37). The comparison uses the best human attempt from at least two experts per task. Two models refused one task; the advantage for Opus 5.5 remained in a seven-task sensitivity analysis.
 
-The 2.30 multiplier concerns experimental compute efficiency on supplied problems with measurable feedback. The broader tasks of identifying a research field and establishing its scientific importance remain outside that evaluation. The preprint relies on problems that remain private.
+The preprint's 2.30 multiplier measures experimental compute efficiency within those supplied problems, which remain private. Choosing a research field and establishing its scientific importance were outside the evaluation.
 
-There is also evidence from outside machine learning. In 2026, Nature published [Co-Scientist](https://doi.org/10.1038/s41586-026-10644-y) and [Robin](https://doi.org/10.1038/s41586-026-10652-y), systems that generate and prioritize scientific hypotheses. Robin used laboratory feedback to guide subsequent experiments, identifying candidates with evidence of biological activity in vitro. Humans supplied the disease area, conducted laboratory experiments, and returned the results. Robin used models available in early 2025; clinical efficacy remains to be established.
+Nature's 2026 publications on [Co-Scientist](https://doi.org/10.1038/s41586-026-10644-y) and [Robin](https://doi.org/10.1038/s41586-026-10652-y) describe systems that generate and prioritize scientific hypotheses. Using models available in early 2025, Robin incorporated laboratory feedback into subsequent experiments and identified candidates with evidence of biological activity in vitro. Humans supplied the disease area, conducted laboratory experiments, and returned the results. The reported biological activity does not establish clinical efficacy.
 
-These achievements extend AI’s demonstrated capabilities from implementation and calculation into research judgment and discovery.
+Across these settings, AI performed parts of research judgment and discovery as well as implementation and calculation.
 
-## 6. Why can the same technology still struggle to conduct valuable research?
+## Research execution and scientific contribution
 
-On October 20, researchers associated with CRUX published [follow-up experiments on open-ended AI research](https://cruxevals.com/research-notes/crux-2-follow-up/). They gave newer frontier models research questions from unpublished machine-learning work and allowed them substantial resources for independent investigation. The original researchers assessed the resulting manuscripts.
+On October 20, researchers associated with CRUX published [follow-up experiments on open-ended AI research](https://cruxevals.com/research-notes/crux-2-follow-up/). Newer frontier models received questions from unpublished machine-learning work and substantial resources for independent investigation. The original researchers assessed the manuscripts from these selected cases outside formal journal review. Both papers received reject judgments: experimental execution had improved, while the evaluators still found the scientific contributions insufficient.
 
-Both papers assessed in the follow-up received reject judgments. There had been improvements in the ability to perform experiments, but the resulting scientific contributions were still insufficient in the evaluators' assessments. The judgments came from the original researchers examining deliberately selected cases, outside formal journal review. The prevalence of such failures across research remains unknown.
+An October preprint, [Station](https://arxiv.org/abs/2610.08927), reported recovering 62.7% of reference-paper findings using an environment that encourages exploration and reflection, compared with substantially lower recovery under several other agent configurations. Its supplied questions were evaluated against findings already established in reference papers.
 
-In contrast, [Station](https://arxiv.org/abs/2610.08927), an October preprint, reported recovering 62.7% of reference-paper findings using an environment that encourages exploration and reflection, compared with substantially lower recovery under several other agent configurations. The questions were supplied, and the evaluation used findings already established in the reference papers.
-
-The two studies examine different kinds of research progress. Station shows how informative feedback and an exploratory environment can improve research execution. CRUX asks whether the resulting work makes a sufficiently valuable new contribution to an unfamiliar problem.
+The studies address different achievements. Station measures recovery of established findings under different research environments. CRUX evaluates whether an investigation makes a valuable new contribution to an unfamiliar problem. Better execution can help with both, while the second also requires establishing why the result matters.
 
 The relevant conditions include the specificity of the objective, the availability of useful alternatives, the speed and informativeness of feedback, and the system’s ability to recognize when its current strategy has ceased to be productive.
 
 In a well-defined experiment, a metric can sometimes establish the significance of an improvement. An open scientific problem may require a further investigation simply to decide whether an improvement matters.
 
-## 7. Discovering useful questions outside academic research
+## Useful questions arise beyond academic research
 
 On November 3, **Simon Willison**, an independent developer and co-creator of Django, published [a small experiment on his own website](https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/).
 
@@ -183,21 +171,17 @@ A research announcement had reported that advanced AI models could interpret neu
 
 His experiment involved neural networks associated with four games. Qwen 3.8 27B identified Pac-Man, Pong, and Breakout, but not Freeway. He published the commands and outputs rather than reporting only a successful example.
 
-The small, four-example investigation added evidence about a specific question left open by the original announcement, at a different scale and under different conditions. A broader sample would be necessary to establish how generally the capability holds.
+The four examples added evidence about a specific question left open by the announcement: whether a smaller, locally runnable model could perform the same kind of interpretation. The result was a limited, reproducible investigation at a different scale.
 
-In another field, **Ahmer Khan and Tom Vaillant** published [an investigation into forced displacement in Assam](https://interactive.thenewhumanitarian.org/stories/2026/03/24/india-assam-evictions-forced-displacement) in March. They brought together official records, legal documents, satellite imagery, and field reporting to establish a picture of demolitions that was unavailable from any one source. Vaillant had [described the AI-assisted investigative tools](https://buriedsignals.com/articles/maz-cli-workshop) used in this work. Independent corroboration and interviews formed part of the reporting, making the separate contribution of AI difficult to quantify.
+In another field, **Ahmer Khan and Tom Vaillant** published [an investigation into forced displacement in Assam](https://interactive.thenewhumanitarian.org/stories/2026/03/24/india-assam-evictions-forced-displacement) in March. They combined official records, legal documents, satellite imagery, and field reporting to establish a picture of demolitions unavailable from any one source. Vaillant [described the AI-assisted investigative tools](https://buriedsignals.com/articles/maz-cli-workshop) used alongside independent corroboration and interviews. The resulting account reflects that combined reporting process; AI's separate contribution was not quantified.
 
-These are very different activities, with different standards of evidence. Both illustrate the distinction between distributing existing information and investigating what existing information can establish when examined differently or combined with new evidence.
-
-The quality of the question, investigation, and evidence determines the contribution, irrespective of institutional affiliation.
+Both investigations used available information to answer a question that the information had not previously resolved. Their standards of evidence differ, but the contribution in each rests on the quality of the question and investigation, irrespective of institutional affiliation.
 
 As the cost of acquiring technical capabilities falls, someone with an important observation but limited ability to conduct the necessary analysis may find an investigation newly feasible. Someone with advanced technical capabilities but no useful question may instead produce more technically sophisticated work of little consequence.
 
-Whether this possibility changes the distribution of scientific achievement is an empirical question.
+## The value of judgment depends on its cost structure
 
-## 8. Does cheaper execution make good judgment more valuable?
-
-It is tempting to conclude that as the cost of solving problems declines, knowing which problems to solve must become more valuable. Under some conditions, that is exactly what happens.
+Cheaper execution allows a useful improvement in project selection to affect more work. Whether the improvement becomes more valuable depends on the cost of obtaining and applying it.
 
 Imagine a research group with a budget of 120 units. Its existing method for choosing projects yields one unit of expected, independently established contribution per completed project. A better method yields 1.5 units per project but costs 20 units to develop and apply across the entire group of projects. Each project costs the same amount to execute and validate, and there are enough distinct worthwhile projects available.
 
@@ -217,55 +201,43 @@ Now suppose the better method instead requires two additional units of effort to
 
 The method that was worth using when projects were expensive is no longer worth using when they are cheap. It still selects better projects. The problem is that the effort involved in selecting each one has become expensive relative to the effort involved in carrying it out.
 
-These hypothetical calculations assume stable expected contributions, distinct projects, a common resource budget, and no separate validation limit. In practice, validation may remain expensive even as execution becomes cheap, and the supply of worthwhile projects is finite.
+Both hypothetical calculations hold expected contributions stable, assume enough distinct worthwhile projects, and use a common budget without a separate validation limit. If validation remains expensive, cheaper execution alone will permit fewer additional completed projects. A finite supply of worthwhile questions also limits the gains.
 
 The economic value of an improvement in judgment depends on what it costs to obtain and how widely it can be applied.
 
 A useful insight, a new method of framing a recurring problem, or a better automated selection process can have extraordinary leverage when it improves many subsequent decisions. Lengthy deliberation about every cheap and reversible investigation may have the opposite effect.
 
-## 9. It may become less important to choose the right problem before beginning
+## Cheap exploration can move selection to a later stage
 
 Cheaper execution can also change the point at which a decision is worth making.
 
-Suppose a person has three plausible explanations for an unexpected result. Previously, investigating each would have required several months. Choosing carefully before committing the available resources was essential.
+Suppose a person has three plausible explanations for an unexpected result. When investigating each requires several months, choosing carefully before committing resources is essential. If AI can conduct a useful preliminary investigation of each in an afternoon, the person can try all three and choose with evidence that was previously too expensive to obtain.
 
-If an AI system can now conduct a useful preliminary investigation of each explanation in an afternoon, the person can postpone the initial choice. The investigations themselves can supply information about which explanation deserves further attention.
-
-The decision can now be made later, with evidence that would previously have been too expensive to obtain.
-
-The mathematical discovery pipeline discussed earlier is one version of this approach. Instead of requiring someone to select every promising problem before work begins, it attempts a larger collection of problems and subsequently evaluates the results. In July, [de Véricourt and colleagues](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7117778) also examined the sequencing of AI-assisted scientific inquiry under uncertainty about the feasibility of hypotheses and the reliability of AI. Their working paper addresses when it is worthwhile to test AI-generated hypotheses rather than treating the value of assistance as constant throughout a project.
+The mathematical discovery pipeline discussed earlier takes this approach by attempting a larger collection of problems and subsequently evaluating the results. In July, [de Véricourt and colleagues](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7117778) examined when to test AI-generated hypotheses under uncertainty about their feasibility and AI's reliability. Their working paper treats the sequencing of inquiry as a decision that changes during a project.
 
 Cheap exploration is especially useful when candidates are genuinely different and preliminary results provide reliable information about their merits. If a hundred investigations are minor variations of the same mistaken premise, little may be learned. If their results are evaluated by a misleading metric, increasing the number of attempts can make the best-looking result more misleading rather than more convincing.
 
 The ability to conduct many trials may therefore reduce the need to select the best initial direction while increasing the need to interpret what those trials reveal.
 
-Persistence has to be judged against the information accumulated during an investigation. The AI in the Grothendieck constant investigation encountered information that could be used to change the question. A system that treats every failed attempt as a reason to try another implementation can miss what the attempts themselves have established. Conversely, abandoning a difficult direction simply because a few attempts failed can be equally unproductive.
+The Grothendieck constant investigation shows why interpreting those trials matters. The obstruction encountered during repeated attempts supplied grounds for changing the question. Failure can justify persistence, revision, or abandonment depending on what it reveals about the alternatives. Treating every failed attempt as a call for another implementation discards that information.
 
-What matters is how new evidence changes the value of continuing, revising, or abandoning an investigation.
-
-## 10. Individual productivity and the breadth of collective inquiry
+## Individual novelty can coexist with narrower collective inquiry
 
 In January, Nature published [Artificial intelligence tools expand scientists' impact but contract science's focus](https://doi.org/10.1038/s41586-025-09922-y), a study of approximately 41.3 million natural-science papers. The authors found substantially higher publication and citation outcomes among scientists associated with AI use, alongside a contraction in collective research breadth.
 
-The reported reduction in the breadth of research topics was 4.63%; the reduction in their measure of researcher engagement was 22%. The study uses historical observational data encompassing AI methods beyond large language models. The causal effects of contemporary agents remain to be established.
+The reported reduction in the breadth of research topics was 4.63%; the reduction in their measure of researcher engagement was 22%. These associations came from historical observational data encompassing AI methods beyond large language models. They describe that history, without isolating the causal effects of contemporary agents.
 
 A separate [2026 study by Bianchini and colleagues](https://doi.org/10.1016/j.respol.2026.105478), based on more than 80 million publications across over 170 research fields from 2005 to 2023, associated AI-related research with higher measures of article-level novelty and citation impact, with differences across fields.
 
-How could research become more novel while the breadth of inquiry decreases?
+Novelty within individual articles and breadth across a field can move differently. Imagine ten laboratories that previously investigated ten subjects. Eight then find an effective way to use AI in the same promising area. Each can produce original, useful research while their collective effort covers fewer subjects. This hypothetical example explains the compatibility of the outcomes; the two studies examined different populations and constructs and did not establish this specific mechanism.
 
-Imagine that ten laboratories previously investigated ten different subjects. Now eight discover an effective way to use AI in the same particularly promising area. Each may produce original, useful research within it. The resulting body of work may contain more discoveries and yet devote less attention to other areas.
-
-A field can produce more original articles while concentrating its efforts on fewer subjects. The two studies measure different populations and constructs; testing the specific mechanism illustrated here would require further evidence.
-
-A related pattern appears in product innovation. [Terwiesch and colleagues](https://doi.org/10.1177/10591478261474243) studied AI-generated product ideas for college students in 2026. The ideas performed well on measures of stated purchase intent, but showed limitations in novelty and diversity across the set. The authors also found that varying generation methods and enlarging the pool could mitigate some of the coverage limitations. Actual market demand remains a separate empirical question.
+A related pattern appears in product innovation. [Terwiesch and colleagues](https://doi.org/10.1177/10591478261474243) studied AI-generated product ideas for college students in 2026, evaluating appeal through stated purchase intent. The ideas performed well on that measure while showing limitations in novelty and diversity across the set. Varying generation methods and enlarging the pool mitigated some coverage limitations. The study measured expressed interest, without establishing actual market demand.
 
 The quality of individual options and the coverage of the space of possible options both matter. This applies at the level of entire research communities as well as individual AI systems.
 
-## 11. Who will evaluate the growing supply of worthwhile results?
+## Evaluation limits how much useful work becomes established knowledge
 
-A result can be correct but already known. A result can be novel but unimportant. A promising claim can be contradicted by evidence that its author has not examined.
-
-Each requires a different kind of evaluation. And evaluation itself consumes resources.
+Correctness, novelty, and importance require different evaluations. A sound result may already be known; an original one may have little consequence. Assessing those properties consumes resources even when generating another candidate is cheap.
 
 Imagine a research community that receives 100 candidate results and can properly investigate ten of them. Now AI enables it to receive 1,000. Suppose the proportion of genuinely useful results actually improves, from 5% to 10%.
 
@@ -276,25 +248,21 @@ Imagine a research community that receives 100 candidate results and can properl
 | Results the community can fully evaluate | 10 | 10 |
 | Useful results found on average if evaluation is randomly allocated | 0.5 | 1 |
 
-The supply of useful results has increased twentyfold. The expected number found by that limited, deliberately simple evaluation process has doubled. An effective screening system could do much better. Improving evaluation capacity or the quality of screening changes the outcome.
+Useful results have increased twentyfold, while the expected number found under random allocation has only doubled. The model isolates the cost of limited evaluation capacity. Effective screening can improve the outcome, and real peer review is selective. Its filters must also give unfamiliar ideas enough attention for their significance to become apparent.
 
-In this simplified model, evaluation determines how much of the larger supply becomes available as established knowledge. Real peer review uses more selective processes, with their own difficulties. A filter that eliminates too many unfamiliar ideas can prevent potentially important results from receiving the attention needed to establish their significance.
-
-In 2026, the editors of Organization Science published [More Versus Better](https://doi.org/10.1287/orsc.2026.ed.v37.n3), analyzing 6,957 initial submissions and 10,389 reviews entered as text. They documented a 42% increase in submissions in the studied comparison, alongside changes in detected AI writing and review measures. The analysis uses imperfect text classifiers and indicators such as readability; causal effects on originality and research quality remain undetermined. The additional submissions themselves create an editorial burden.
+In 2026, the editors of Organization Science published [More Versus Better](https://doi.org/10.1287/orsc.2026.ed.v37.n3), analyzing 6,957 initial submissions and 10,389 reviews entered as text. They documented a 42% increase in submissions in the studied comparison, alongside changes in detected AI writing and review measures. The additional submissions created an editorial burden. The analysis used imperfect text classifiers and indicators such as readability, leaving the causal effects on originality and research quality undetermined.
 
 The same distinction matters when a person publishes a technical analysis, a product report, or an explanation of a scientific discovery. The cost of producing another document may be negligible to the author while the cost of determining whether it contains anything worth knowing remains substantial for the reader.
 
-Whether online information has become less valuable requires separate evidence. The underlying concern is the widening gap that can develop between the cost of producing information and the cost of finding what is worth knowing.
+That gap between production and evaluation can grow even when the proportion of useful results improves, as the hypothetical example demonstrates.
 
-## 12. What actually constitutes an intellectual contribution?
+## Intellectual contribution is visible in what the work changes
 
 In [Mathematics in the Age of AI](https://arxiv.org/abs/2608.16753), published in August, Terence Tao examined the implications of AI for mathematics under the assumption that it can perform substantial research-level work. One of the questions this raises concerns the aims of mathematical research itself: the significance of results, their relationship to other ideas, and the understanding they make possible.
 
-A correct proof is a genuine achievement. But a field in which thousands of correct proofs can be produced cheaply still needs to establish which results illuminate something important and which are useful for further inquiry. In some circumstances the best way to do that may itself involve AI.
+A field able to produce thousands of correct proofs cheaply still needs to establish which results illuminate something important or enable further inquiry. AI can also help with that evaluation. The contribution includes the understanding made possible by a result as well as its correctness.
 
-There is a parallel problem for people using these systems. Someone who writes none of a research report may have supplied its central question, recognized an inconsistency in the evidence, designed the investigation, or identified the explanation that made the findings intelligible. Someone who writes every sentence may have done little more than reproduce familiar information. The reverse is also possible.
-
-Counting who wrote the sentences reveals little about the intellectual contribution. A better starting point is what changed as a consequence of the work.
+The same distinction applies to people using these systems. A person who writes none of a report may supply its central question, recognize an inconsistency, design the investigation, or explain the findings. Writing every sentence can also amount to reproducing familiar information. Assessing contribution requires identifying the consequential work behind the text:
 
 | Claim about the work | What would support it? |
 |---|---|
@@ -304,26 +272,18 @@ Counting who wrote the sentences reveals little about the intellectual contribut
 | It resolves an apparent contradiction | An explanation accounting for the conflicting observations and surviving plausible alternatives |
 | It selects a better research direction | Evidence that the decision improves the use of resources or leads to a more informative outcome |
 
-A synthesis can make a substantive contribution by showing why apparently conflicting studies are compatible. Its explanation must account for what those studies actually measured, withstand plausible alternatives, and add something to the existing understanding.
+A synthesis advances understanding when it explains apparently conflicting findings in a way that accounts for what the studies measured and withstands plausible alternatives.
 
 An important unresolved question may deserve more attention than a novel but inconsequential one. A well-grounded negative finding may prevent years of unproductive research, even when the original objective remains unattained.
 
 Finally, choosing a scientific question within a disease area, choosing which disease to study, and choosing how society should allocate resources among competing needs are different decisions. Correct technical predictions can inform all of them. The last two also require judgments about whose needs matter and how to weigh competing priorities.
 
-The intellectual contribution lies in the objectives pursued, the consequential decisions made along the way, the evidence supporting those decisions, and the resulting improvement in what we know or can do.
+These choices connect intellectual contribution to the objectives pursued and the evidence supporting consequential decisions along the way.
 
 ## Conclusion
 
-AI can already help find research questions, formulate hypotheses, select experiments, and discover results. Some of these activities can be performed remarkably well. In other settings, systems conduct extensive technically competent work without recognizing a more promising direction or establishing a contribution worth the effort.
+AI already participates in discovering questions, selecting experiments, and evaluating results. Its achievements in these activities undermine any fixed division in which humans choose the problems and machines merely solve them. The remaining demands differ across investigations: generating a useful alternative, recognizing its value, interpreting an obstruction, or establishing the importance of a result.
 
-Problem discovery, evaluation, execution, and validation can advance at different rates. The evidence reviewed here shows how progress in one can expose limitations in another.
+Cheaper execution changes when those decisions are worth making. A reusable improvement in judgment can benefit more projects, while expensive selection repeated for every cheap trial can consume the advantage. Exploration can supply evidence before a commitment is made. When evaluation capacity falls behind the supply of results, finding and validating the useful work becomes a constraint on progress.
 
-Cheaper execution can make a useful insight applicable to far more work. It can also make painstaking advance selection unnecessary, allowing a question to be investigated before deciding whether to commit to it. And when the supply of results outgrows the capacity to evaluate them, progress can depend on an activity that has little to do with generating another solution.
-
-Advances in AI’s own problem discovery and judgment could change this allocation of work again. The appropriate measure of that progress is the quality and consequences of the problems it chooses.
-
-**As our ability to solve problems expands, how well are we discovering the problems whose solutions would change something that matters — and establishing that they have?**
-
----
-
-*Scope and limitations: All cited publications or publication versions appeared in 2026. Some describe earlier experiments or analyze historical observations; the article distinguishes these from evidence about contemporary AI systems. Mathematical and benchmark studies include preprints, provider reports and selected cases. Their findings apply to particular settings; representative success rates, long-term comparative advantages, and causal effects across research fields require further investigation. Resource calculations and examples are hypothetical. The proposed distinctions are an interpretive synthesis whose general validity and historical priority remain open to examination. Original sources are linked throughout.*
+People and AI systems can contribute at each stage. Their contribution depends on the questions they introduce, the decisions those questions change, and the knowledge or practical improvements that follow. Choosing which objectives deserve those efforts also involves judgments about whose needs matter. Progress in autonomous discovery should be assessed through the quality and consequences of the problems pursued, including how convincingly their value is established.
